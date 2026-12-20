@@ -8,3 +8,11 @@ Play: https://mishalc.github.io/neon-masala-play/
 - Hold Space and let go to pound
 - Drag in circles in the bowl to grind
 - Undo coin (Z), hold the brass coin to empty (Del)
+
+## The game, as on `main` (updated 2026-12-20)
+
+Play: https://mishalc.github.io/neon-masala-play/game/
+
+- The game plays in the pixel look by default. Options has a Look row (preview) to switch to the flat look, or add `?look=flat` to the address.
+- Proof screens of the new look: `game/?table&look=flat`, `game/?spices&look=flat`, `game/?assets&look=flat`, `game/?room&look=flat`.
+- PS5 controller: vibration and adaptive triggers at the mortar, in Chrome or Edge on desktop; use the Connect prompt, then R2 pounds.
