@@ -1,4 +1,4 @@
-import{t as e}from"./BufferGeometryUtils-BQd0cva_.js";import{Ln as t,_t as n,cr as r,gt as i,h as a,ht as o,lr as s,s as c,ur as l}from"./three.core-3OqMMND5.js";import{a as u,n as d,r as f}from"./look-3hQuxvHT.js";var p=new WeakMap,m=e=>`vec3(${e.map(e=>e.toFixed(4)).join(`, `)})`;function h({light:e,...t}={}){let r=new n(t),i=e??u;return p.set(r,t),r.onBeforeCompile=e=>{e.vertexShader=`varying vec3 vFlatN;
+import{t as e}from"./BufferGeometryUtils-BQd0cva_.js";import{Ln as t,_t as n,cr as r,gt as i,h as a,ht as o,lr as s,s as c,ur as l}from"./three.core-3OqMMND5.js";import{a as u,n as d,r as f}from"./look-C4T3tIsL.js";var p=new WeakMap,m=e=>`vec3(${e.map(e=>e.toFixed(4)).join(`, `)})`;function h({light:e,...t}={}){let r=new n(t),i=e??u;return p.set(r,t),r.onBeforeCompile=e=>{e.vertexShader=`varying vec3 vFlatN;
 `+e.vertexShader.replace(`#include <begin_vertex>`,`#include <begin_vertex>
         vec3 flatN = normal;
         #ifdef USE_INSTANCING
