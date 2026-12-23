@@ -9,7 +9,7 @@ Play: https://mishalc.github.io/neon-masala-play/
 - Drag in circles in the bowl to grind
 - Undo coin (Z), hold the brass coin to empty (Del)
 
-## The game, as on `main` (updated 2026-12-22)
+## The game, as on `main` (updated 2026-12-23)
 
 Play: https://mishalc.github.io/neon-masala-play/game/
 
