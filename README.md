@@ -14,5 +14,6 @@ Play: https://mishalc.github.io/neon-masala-play/
 Play: https://mishalc.github.io/neon-masala-play/game/
 
 - The game opens in the painted look (V3): the yard, the spice garden, the house, the mortar and the pan.
+- New: bananas, coconut and jackfruit to plant and pick in the yard's field, and seasons that turn every 28 days.
 - The retired pixel look is kept for comparison only, at its own address: `game/?look=pixel`.
 - PS5 controller: vibration and adaptive triggers at the mortar, in Chrome or Edge on desktop; use the Connect prompt, then R2 pounds.
