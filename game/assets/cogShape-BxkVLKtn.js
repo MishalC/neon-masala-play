@@ -1,0 +1,1 @@
+var e={teeth:8,tip:.5,ring:.39},t=.15;function n(){let t=Math.PI/e.teeth;return Array.from({length:e.teeth*4},(n,r)=>{let i=Math.floor(r/2),a=i%2==0?e.tip:e.ring,o=(i+r%2)*t;return{x:Math.cos(o)*a,y:Math.sin(o)*a}})}export{n,t};

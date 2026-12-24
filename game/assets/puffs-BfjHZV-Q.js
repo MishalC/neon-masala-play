@@ -1,0 +1,18 @@
+import{j as e,l as t,o as n}from"./look-D_-hP4Q5.js";import{In as r,Nt as i,c as a,cr as o,k as s,m as c,s as l}from"./three.core-DfLoDbx_.js";var u=256,d=[0,1,0],f=new c(1,.97,.93),p=class{points;puffs=[];material;geometry=new a;steamDue=new Map;random;toWindow;across;drift;constructor(a=n,c=d,f=1){this.random=e(f);let p=new o(...c);this.toWindow=new o(...a).addScaledVector(p,-p.dot(new o(...a))).normalize(),this.across=this.toWindow.clone().cross(p),this.drift=this.toWindow.clone().multiplyScalar(.52);let m=this.geometry;m.setAttribute(`position`,new l(new Float32Array(u*3),3).setUsage(s)),m.setAttribute(`color`,new l(new Float32Array(u*3),3).setUsage(s)),m.setAttribute(`size`,new l(new Float32Array(u),1).setUsage(s)),m.setAttribute(`alpha`,new l(new Float32Array(u),1).setUsage(s)),m.setDrawRange(0,0);let h=t.map(e=>e.toFixed(3)).join(`, `);this.material=new r({transparent:!0,depthWrite:!1,vertexColors:!0,uniforms:{pxPerUnit:{value:100}},vertexShader:`uniform float pxPerUnit;
+        attribute float size;
+        attribute float alpha;
+        varying vec3 vC;
+        varying float vA;
+        void main() {
+          vC = color;
+          vA = alpha;
+          gl_PointSize = size * pxPerUnit * 1.2;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }`,fragmentShader:`varying vec3 vC;
+        varying float vA;
+        void main() {
+          float d = length(gl_PointCoord - 0.5);
+          if (d > 0.5) discard;
+          vec3 col = mix(vC, vec3(${h}), 0.4);
+          gl_FragColor = vec4(col, vA * 0.7 * (1.0 - smoothstep(0.22, 0.5, d)));
+        }`}),this.points=new i(m,this.material),this.points.frustumCulled=!1,this.points.layers.set(1)}setScale(e){this.material.uniforms.pxPerUnit.value=e}steam(e,t,n,r,i){let a=(this.steamDue.get(e)??0)+n*r;for(;a>=1;a--)this.rise(t,i);this.steamDue.set(e,a)}rise(e,{colour:t=f,rise:n=1,size:r=1,life:i=1,opacity:a=1}={}){let s=()=>this.random()-.5,l=e.clone().add(new o(s()*.2,0,s()*.2)),u=this.toWindow.clone().multiplyScalar(.3+this.random()*.25).add(this.across.clone().multiplyScalar(s()*.4));u.y=.4*n,this.add({pos:l,vel:u,life:(2.4+this.random()*.8)*i,size:(.16+this.random()*.08)*r,colour:new c(t),steam:!0,opacity:a})}get count(){return this.puffs.length}dust(e,t,n,{spread:r=1,rise:i=1,size:a=1}={}){for(let s=0;s<n;s++){let n=this.random()*Math.PI*2,s=(.4+this.random()*.6)*r,c=new o(Math.cos(n)*s,(.4+this.random()*.4)*i,Math.sin(n)*s);this.add({pos:e.clone(),vel:c,life:.6+this.random()*.5,size:(.05+this.random()*.05)*a,colour:t,steam:!1,opacity:1})}}update(e){let t=this.puffs;if(t.length!==0||this.geometry.drawRange.count!==0){for(let n=t.length-1;n>=0;n--){let r=t[n];if(r.life-=e,r.life<=0){t.splice(n,1);continue}r.vel.addScaledVector(this.drift,e),r.vel.y+=(r.steam?.1:-.4)*e;let i=Math.exp(-(r.steam?.6:3)*e);r.vel.x*=i,r.vel.z*=i,r.pos.addScaledVector(r.vel,e)}this.write()}}dispose(){this.geometry.dispose(),this.material.dispose()}add(e){this.puffs.length>=u&&this.puffs.shift(),this.puffs.push({...e,max:e.life,colour:e.colour.clone()})}write(){let e=this.geometry,t=e.getAttribute(`position`),n=e.getAttribute(`color`),r=e.getAttribute(`size`),i=e.getAttribute(`alpha`);this.puffs.forEach((e,a)=>{let o=e.life/e.max;t.setXYZ(a,e.pos.x,e.pos.y,e.pos.z),n.setXYZ(a,e.colour.r,e.colour.g,e.colour.b),r.setX(a,e.size*(e.steam?1+(1-o)*2.5:3.2-o*2.2)),i.setX(a,(e.steam?Math.sin(Math.PI*o)*.5:Math.min(1,o*1.6)*.9)*e.opacity)});for(let e of[t,n,r,i])e.needsUpdate=!0;e.setDrawRange(0,this.puffs.length)}};export{p as t};
