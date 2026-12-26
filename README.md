@@ -9,12 +9,12 @@ Play: https://mishalc.github.io/neon-masala-play/
 - Drag in circles in the bowl to grind
 - Undo coin (Z), hold the brass coin to empty (Del)
 
-## The game, version 0.4.0 (updated 2026-12-26)
+## The game, version 0.5.0 (updated 2026-12-26)
 
 Play: https://mishalc.github.io/neon-masala-play/game/
 
 - The game opens in the painted look (V3): the yard, the spice garden, the house, the mortar and the pan.
-- New: a second pick from coriander, chili and jackfruit, small moves and a belly rub for Azzy the dog, and a roasting pan with a painted wood fire and seeds that pop.
-- Before that: a start screen with Free play, a shop, selling jars from the crate, a jar shelf and a recipe book, nightfall and rain, and PlayStation and Xbox controllers.
+- New: a bigger kitchen with a chopping board where you slice ginger, lessons on small papers in the yard, garden and house, a crate that says what you will get, clearer smoke in the pan, and Options that open by themselves if a controller stops.
+- Before that: a second pick from coriander, chili and jackfruit, small moves and a belly rub for Azzy the dog, a painted wood fire, a start screen with Free play, a shop, a jar shelf and a recipe book, nightfall and rain, and PlayStation and Xbox controllers.
 - The retired pixel look is kept for comparison only, at its own address: `game/?look=pixel`.
 - PS5 controller: vibration and adaptive triggers at the mortar and the pan, in Chrome or Edge on desktop; use the Connect prompt, then R2 pounds.

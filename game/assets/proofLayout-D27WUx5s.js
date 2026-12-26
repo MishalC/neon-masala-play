@@ -1,1 +1,0 @@
-var e={radius:.35,height:1,teaLevel:.78},t={radius:.72,height:.45},n={radius:.3},r={radius:.65,deep:1.1},i=[{key:`tea_glass`,label:`Tea glass`,x:1.9,z:-.7,radius:e.radius},{key:`clay_bowl`,label:`Clay bowl`,x:-2,z:.2,radius:t.radius},{key:`brass_coin`,label:`Brass coin`,x:.3,z:1.3,radius:n.radius}];export{e as a,i,t as n,r,n as t};
