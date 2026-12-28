@@ -1,0 +1,1 @@
+var e=e=>`art3d/painted/${e}.webp`;export{e as t};

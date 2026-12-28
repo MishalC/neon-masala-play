@@ -1,0 +1,1 @@
+export{t as paintedFile}from"./painted-sOJYCj3z.js";
