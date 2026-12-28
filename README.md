@@ -2,7 +2,7 @@
 
 A build-only preview of an illustrated, 3D-lit art direction for the mortar in Neon Masala. The game's source is private; this repo holds only the built files.
 
-Play: https://mishalc.github.io/neon-masala-play/
+Play the art test: https://mishalc.github.io/neon-masala-play/?c3d (the address without `?c3d` opens the game)
 
 - Click a spice on the wheel to add a scoop (mouse wheel turns the wheel)
 - Hold Space and let go to pound
