@@ -9,14 +9,15 @@ Play the art test: https://mishalc.github.io/neon-masala-play/?c3d (the address 
 - Drag in circles in the bowl to grind
 - Undo coin (Z), hold the brass coin to empty (Del)
 
-## The game, version 0.8.0 (updated 2026-12-31)
+## The game, version 0.9.1 (updated 2027-01-01)
 
 Play: https://mishalc.github.io/neon-masala-play/game/
 
 - The game opens in the painted look (V3): the yard, the spice garden, the house, the mortar and the pan.
-- New: customers ask for jars at the wooden box, masala chai with your own Chai spice jar, a chopping board where every root takes real cuts, recipe cards and more spices at the kadé, and a tool that digs in front of you.
-- Before that: a saucepan for Koththamalli and milk tea, a smith's stall with bigger bags, a crate that fills up as you put jars in, red onions to grow and chop, Lunu Miris with salt and lime, and lessons at the mortar.
-- Earlier: a bigger kitchen with a chopping board where you slice ginger, lessons in the yard, garden and house, a crate that says what you will get, clearer smoke in the pan, and Options that open by themselves if a controller stops.
-- And: a second pick from coriander, chili and jackfruit, small moves and a belly rub for Azzy the dog, a painted wood fire, a start screen with Free play, a shop, a jar shelf and a recipe book, nightfall and rain, and PlayStation and Xbox controllers.
+- New: a drying rack for fresh spices and ginger, more garden beds, a better selling crate, a tutorial that shows you the first days, rain on the windows indoors, and Azzy the dog's bowls and stick.
+- Before that: customers ask for jars at the wooden box, masala chai with your own Chai spice jar, a chopping board where every root takes real cuts, recipe cards and more spices at the kadé, and a tool that digs in front of you.
+- Earlier: a saucepan for Koththamalli and milk tea, a smith's stall with bigger bags, a crate that fills up as you put jars in, red onions to grow and chop, Lunu Miris with salt and lime, and lessons at the mortar.
+- And: a bigger kitchen with a chopping board where you slice ginger, lessons in the yard, garden and house, a crate that says what you will get, clearer smoke in the pan, and Options that open by themselves if a controller stops.
+- Also: a second pick from coriander, chili and jackfruit, small moves and a belly rub for Azzy the dog, a painted wood fire, a start screen with Free play, a shop, a jar shelf and a recipe book, nightfall and rain, and PlayStation and Xbox controllers.
 - The retired pixel look is kept for comparison only, at its own address: `game/?look=pixel`.
 - PS5 controller: vibration and adaptive triggers at the mortar and the pan, in Chrome or Edge on desktop; use the Connect prompt, then R2 pounds.
