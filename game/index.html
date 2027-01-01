@@ -10,45 +10,45 @@
     <link rel="preload" as="image" type="image/webp" href="./art3d/painted/wait_dog_sit.webp" fetchpriority="high" />
     <link rel="preload" as="image" type="image/webp" href="./art3d/painted/wait_dog_sit_tail.webp" fetchpriority="high" />
     <style>html,body{overscroll-behavior:none;background:#281e18;height:100%;margin:0;overflow:hidden}#game{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;position:fixed;inset:0;overflow:hidden}#game canvas{image-rendering:pixelated;display:block}#wait-dog{--u:calc(100vh / 720);z-index:3;pointer-events:none;background:#281e18;transition:opacity .2s linear;position:absolute;inset:0;overflow:hidden}#wait-dog[data-on=false]{opacity:0}#wait-dog.wd-gone{display:none}.wd-lamp{background:radial-gradient(46vmin 40vmin at 50% 47%,#eca11e9e,#c8643c57 46%,#b56d501f 74%,#0000 100%);animation:5s ease-in-out infinite wd-flicker;position:absolute;inset:0}.wd-dog{width:0;height:0;position:absolute;top:61%;left:50%}.wd-shade{left:calc(var(--u) * -122.4);bottom:calc(var(--u) * -17);width:calc(var(--u) * 244.8);height:calc(var(--u) * 34);filter:blur(calc(var(--u) * 7));background:#281e18cc;border-radius:50%;position:absolute}.wd-pose{transform-origin:0 0;will-change:transform, opacity;width:0;height:0;animation-duration:12s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;position:absolute;bottom:0;left:0}.wd-pose img{display:block;position:absolute}.wd-front,.wd-back,.wd-yawn{opacity:0}.wd-ready .wd-sit{animation-name:wd-sit}.wd-ready .wd-front{animation-name:wd-front}.wd-ready .wd-back{animation-name:wd-back}.wd-ready .wd-yawn{animation-name:wd-yawn}.wd-dog_sit_tail{animation:.21s ease-in-out infinite alternate wd-wag}.wd-dog_sit{animation:2.6s ease-in-out infinite alternate wd-breathe}.wd-dog_sit_tail{left:calc(var(--u)*52.7);bottom:calc(var(--u)*8.2);width:calc(var(--u)*55.8);height:calc(var(--u)*24.5);transform-origin:calc(var(--u)*8.5) calc(var(--u)*14.6)}.wd-dog_sit{left:calc(var(--u)*-57.5);bottom:calc(var(--u)*-2);width:calc(var(--u)*126.1);height:calc(var(--u)*240);transform-origin:calc(var(--u)*57.5) calc(var(--u)*238)}.wd-dog_yawn{left:calc(var(--u)*-139.1);bottom:calc(var(--u)*-3.4);width:calc(var(--u)*234.3);height:calc(var(--u)*249.2);transform-origin:calc(var(--u)*139.1) calc(var(--u)*245.8)}.wd-dog_stretch_front{left:calc(var(--u)*-150.6);bottom:calc(var(--u)*-5.8);width:calc(var(--u)*301.2);height:calc(var(--u)*265.9);transform-origin:calc(var(--u)*59.8) calc(var(--u)*260.1)}.wd-dog_stretch_back{left:calc(var(--u)*-144.5);bottom:calc(var(--u)*-1.4);width:calc(var(--u)*321.3);height:calc(var(--u)*223);transform-origin:calc(var(--u)*125.8) calc(var(--u)*221.7)}@keyframes wd-flicker{0%,to{opacity:.93}35%{opacity:1}55%{opacity:.95}75%{opacity:.99}}@keyframes wd-wag{0%{transform:rotate(-20deg)}to{transform:rotate(9deg)}}@keyframes wd-breathe{to{transform:scaleY(1.012)}}@keyframes wd-sit{0%{opacity:1;transform:scaleY(1)}25.583%{opacity:1;transform:scaleY(1)}26.658%{opacity:1;transform:scaleY(.92)}26.667%{opacity:0;transform:scaleY(.92)}46.658%{opacity:0;transform:scaleY(.9)}46.667%{opacity:1;transform:scaleY(.9)}47.75%{opacity:1;transform:scaleY(1)}70.583%{opacity:1;transform:scaleY(1)}71.658%{opacity:1;transform:scaleY(.92)}71.667%{opacity:0;transform:scaleY(.92)}84.992%{opacity:0;transform:scaleY(.9)}85%{opacity:1;transform:scaleY(.9)}86.083%{opacity:1;transform:scaleY(1)}to{opacity:1;transform:scaleY(1)}}@keyframes wd-front{0%{opacity:0;transform:scaleY(1)}26.658%{opacity:0;transform:scaleY(.9)}26.667%{opacity:1;transform:scaleY(.9)}27.75%{opacity:1;transform:scaleY(1)}32.5%{opacity:1;transform:scaleY(.965)}37.25%{opacity:1;transform:scaleY(1)}38.325%{opacity:1;transform:scaleY(.92)}38.333%{opacity:0;transform:scaleY(.92)}to{opacity:0;transform:scaleY(1)}}@keyframes wd-back{0%{opacity:0;transform:scaleY(1)}38.325%{opacity:0;transform:scaleY(.9)}38.333%{opacity:1;transform:scaleY(.9)}39.417%{opacity:1;transform:scaleY(1)}45.583%{opacity:1;transform:scaleY(1)}46.658%{opacity:1;transform:scaleY(.92)}46.667%{opacity:0;transform:scaleY(.92)}to{opacity:0;transform:scaleY(1)}}@keyframes wd-yawn{0%{opacity:0;transform:scaleY(1)}71.658%{opacity:0;transform:scaleY(.9)}71.667%{opacity:1;transform:scaleY(.9)}72.75%{opacity:1;transform:scaleY(1)}75.833%{opacity:1;transform:scaleY(1.05)}81.667%{opacity:1;transform:scaleY(1.05)}83.917%{opacity:1;transform:scaleY(1)}84.992%{opacity:1;transform:scaleY(.92)}85%{opacity:0;transform:scaleY(.92)}to{opacity:0;transform:scaleY(1)}}.wd-note{color:#2f2440;font:600 calc(var(--u) * 22) / calc(var(--u) * 26) "Baloo 2", sans-serif;padding:calc(var(--u) * 8) calc(var(--u) * 16);border-radius:calc(var(--u) * 7);box-shadow:calc(var(--u) * 4) calc(var(--u) * 5) 0 #3a2d448c;background:#f4ead2;position:absolute;top:69%;left:50%;transform:translate(-50%)}.wd-note i{font-style:normal;animation:1.6s step-end infinite wd-dot1}.wd-note i:nth-child(2){animation-name:wd-dot2}.wd-note i:nth-child(3){animation-name:wd-dot3}@keyframes wd-dot1{0%{opacity:0}25%{opacity:1}}@keyframes wd-dot2{0%{opacity:0}50%{opacity:1}}@keyframes wd-dot3{0%{opacity:0}75%{opacity:1}}</style>
-    <script type="module" crossorigin src="./assets/index-CJ_Xzavp.js"></script>
+    <script type="module" crossorigin src="./assets/index-DOmclV7J.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/phaser.esm-DBMRJHOE.js">
-    <link rel="modulepreload" crossorigin href="./assets/config-C8m8CdZF.js">
+    <link rel="modulepreload" crossorigin href="./assets/config-BNJ36clm.js">
     <link rel="modulepreload" crossorigin href="./assets/palette-CDbniXHy.js">
-    <link rel="modulepreload" crossorigin href="./assets/night-fgcraD-y.js">
-    <link rel="modulepreload" crossorigin href="./assets/tableText-DzJJy9XR.js">
-    <link rel="modulepreload" crossorigin href="./assets/paperLayer-C0uJV_Lw.js">
-    <link rel="modulepreload" crossorigin href="./assets/layout-BBnLbB90.js">
+    <link rel="modulepreload" crossorigin href="./assets/night-D1lbx7Z8.js">
+    <link rel="modulepreload" crossorigin href="./assets/tableText-DxrEBzir.js">
+    <link rel="modulepreload" crossorigin href="./assets/paperLayer-BfMwCdGh.js">
+    <link rel="modulepreload" crossorigin href="./assets/layout-BUHMoe6b.js">
     <link rel="modulepreload" crossorigin href="./assets/shelfJars-D2KL7QjK.js">
-    <link rel="modulepreload" crossorigin href="./assets/startPicture-Cuz7VMJ0.js">
+    <link rel="modulepreload" crossorigin href="./assets/startPicture-CcyFEqlf.js">
     <link rel="modulepreload" crossorigin href="./assets/dropins-Dyh7PzOm.js">
     <link rel="modulepreload" crossorigin href="./assets/assetList-BNtzxyjG.js">
     <link rel="modulepreload" crossorigin href="./assets/painted-sOJYCj3z.js">
     <link rel="modulepreload" crossorigin href="./assets/three.core-D_oulq9x.js">
-    <link rel="modulepreload" crossorigin href="./assets/pictures-Ze20r2A9.js">
+    <link rel="modulepreload" crossorigin href="./assets/pictures-si5UAAW9.js">
     <link rel="modulepreload" crossorigin href="./assets/assets-DHKLT4ZB.js">
     <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-B9IwzWbS.js">
-    <link rel="modulepreload" crossorigin href="./assets/glows-Da0MlH0p.js">
-    <link rel="modulepreload" crossorigin href="./assets/stage-B4q5TAfM.js">
-    <link rel="modulepreload" crossorigin href="./assets/herPose-BLA85lGg.js">
-    <link rel="modulepreload" crossorigin href="./assets/proofFieldLayout-Cc_gXLYc.js">
-    <link rel="modulepreload" crossorigin href="./assets/dogParts-LxNmf6Aw.js">
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-DUTjbZNf.js">
-    <link rel="modulepreload" crossorigin href="./assets/mortarLook-BoQmKrxz.js">
-    <link rel="modulepreload" crossorigin href="./assets/props-DM4rENnp.js">
-    <link rel="modulepreload" crossorigin href="./assets/roastLook-Disc6u4s.js">
-    <link rel="modulepreload" crossorigin href="./assets/pieces-gCGU_GL3.js">
-    <link rel="modulepreload" crossorigin href="./assets/mortarPaint-CImLAQ9O.js">
-    <link rel="modulepreload" crossorigin href="./assets/spices-65qyB9rl.js">
-    <link rel="modulepreload" crossorigin href="./assets/mortarModels-C6BHpbn1.js">
-    <link rel="modulepreload" crossorigin href="./assets/mortarStage-DR0QIhB1.js">
-    <link rel="modulepreload" crossorigin href="./assets/knifeStage-BKtbAj18.js">
-    <link rel="modulepreload" crossorigin href="./assets/houseLayout-1NppGYhG.js">
-    <link rel="modulepreload" crossorigin href="./assets/potLook-RJ0rKFxS.js">
-    <link rel="modulepreload" crossorigin href="./assets/shelfLayout-BXYMvPlt.js">
+    <link rel="modulepreload" crossorigin href="./assets/glows-Sk7QwdQ_.js">
+    <link rel="modulepreload" crossorigin href="./assets/stage-Dl-cs1Ik.js">
     <link rel="modulepreload" crossorigin href="./assets/gardenPlants-DSKw5-qR.js">
-    <link rel="modulepreload" crossorigin href="./assets/gardenLayout-Db8no65v.js">
-    <link rel="stylesheet" crossorigin href="./assets/paperLayer-jIihpecl.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-CbSyV0Uo.css">
+    <link rel="modulepreload" crossorigin href="./assets/herPose-COcX27t3.js">
+    <link rel="modulepreload" crossorigin href="./assets/proofFieldLayout-DsKQzt5X.js">
+    <link rel="modulepreload" crossorigin href="./assets/dogParts-a0IjvBYL.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-DUTjbZNf.js">
+    <link rel="modulepreload" crossorigin href="./assets/mortarLook-C5zffATB.js">
+    <link rel="modulepreload" crossorigin href="./assets/props-PktSCx1P.js">
+    <link rel="modulepreload" crossorigin href="./assets/roastLook-Ci1-JTQT.js">
+    <link rel="modulepreload" crossorigin href="./assets/pieces-BgILeZ-g.js">
+    <link rel="modulepreload" crossorigin href="./assets/mortarPaint-BwxS4rp8.js">
+    <link rel="modulepreload" crossorigin href="./assets/spices-DjogEC9z.js">
+    <link rel="modulepreload" crossorigin href="./assets/mortarModels-CJHZGNaY.js">
+    <link rel="modulepreload" crossorigin href="./assets/mortarStage-DRNAJNte.js">
+    <link rel="modulepreload" crossorigin href="./assets/knifeStage-I2uyVXtJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/houseLayout-BuA-V8lz.js">
+    <link rel="modulepreload" crossorigin href="./assets/potLook-Dv5qxxLC.js">
+    <link rel="modulepreload" crossorigin href="./assets/shelfLayout-Be3gxJpF.js">
+    <link rel="modulepreload" crossorigin href="./assets/gardenLayout-DCl067IW.js">
+    <link rel="stylesheet" crossorigin href="./assets/paperLayer-DcOl0Iay.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DQxqBRy5.css">
   </head>
   <body>
     <div id="game">
